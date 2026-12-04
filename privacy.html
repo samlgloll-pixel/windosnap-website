@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta name="msvalidate.01" content="489901BF9A1F6E82AA15E701BCF1D30C">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Privacy policy | Windosnap</title>
+<meta name="description" content="What Windosnap stores on your PC, when it uses the internet, and what it never collects.">
+<link rel="canonical" href="https://windosnap.com/privacy.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#F4F7FB">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Windosnap">
+<meta property="og:title" content="Privacy policy | Windosnap"><meta property="og:description" content="What Windosnap stores on your PC, when it uses the internet, and what it never collects.">
+<meta property="og:url" content="https://windosnap.com/privacy.html"><meta property="og:image" content="https://windosnap.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://windosnap.com/og-image.png">
+
+<link rel="stylesheet" href="css/pages.css?v=buy1">
+<link rel="stylesheet" href="/css/theme.css?v=t24"><link rel="stylesheet" href="/css/site.css?v=n4"></head>
+<body>
+<header class="wsh"><div class="wsh-bar">
+<a class="wsh-brand" href="/"><img src="/logo-mark.png" width="46" height="46" alt="">Windosnap</a>
+<div class="wsh-nav" role="navigation" aria-label="Main"><a href="/">Home</a><a href="/features.html">Features</a><a href="/notch.html">Notch guide</a><a href="/#pricing">Pricing</a><a href="/about.html">About</a><a href="/#faq">FAQ</a><a href="/whats-new.html">Changelog</a></div>
+<span class="wsh-soc"><a class="wsh-ic wsh-yt" href="https://www.youtube.com/@windosnap" target="_blank" rel="noopener" aria-label="Windosnap on YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2C.5 9 .5 12 .5 12s0 3 .5 4.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.5-1.8.5-4.8.5-4.8s0-3-.5-4.8zM9.8 15.2V8.8l5.6 3.2z"/></svg></a>
+<button type="button" class="wsh-ic" id="mode" aria-label="Switch light or dark"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.5 0-.9-.1-1.3A6 6 0 0 1 12 3z"/></svg></button></span>
+<a class="wsh-gs storebtn" href="/download.html">Get Started</a>
+</div></header>
+
+<div class="wrap">
+
+<main>
+<h1>Privacy policy</h1>
+<p>Last updated: 2026-11-27 (version 1.0.0.0)</p>
+<p>Windosnap does not use advertising or third-party usage analytics. Most desktop-app data is stored locally. The website and licensing service process limited information needed to deliver purchases, recover license keys, and activate or renew licenses, as described in this policy.</p>
+<h2>What the app stores on your PC</h2>
+<p>To do its job, Windosnap saves the following in <code>%AppData%\Windosnap\</code> on your own computer:</p>
+<ul>
+<li><code>settings.txt</code> - your choices (restore delay, protected games list, etc.)</li>
+<li><code>positions.txt</code> - for each app, its executable/window class name and window position and size, per monitor setup</li>
+<li><code>error.log</code> - technical error messages, only if something goes wrong</li>
+</ul>
+<p>Most app data stored in this folder stays on your device. Some features make network requests: license activation and renewal; optional translation, weather and stocks; site-icon downloads; speed tests when you start them; and update checks (on by default, can be switched off). The relevant sections below explain what information each service receives. Windosnap has no user account system, advertising, general usage analytics or crash-reporting service. You can delete the folder at any time, or choose to delete it when uninstalling.</p>
+<h2>The notch (clipboard, notes, timers)</h2>
+<ul>
+<li><strong>Clipboard history</strong> (can be switched off in Privacy): text you copy is kept in memory so you can search it. It is written to <code>clipboard.txt</code> in the folder above <strong>only if you turn on "Remember after restart"</strong>. Old items are deleted automatically after 7 days, 30 days or never, as you choose. Copies marked by password managers as "do not monitor" are skipped. Images are never stored.</li>
+<li><strong>Notes</strong> you type in the notch are saved in <code>notes.txt</code> in the folder above.</li>
+<li><strong>Timers</strong> are not saved.</li>
+<li>The notch can show the time and battery level of your PC, read from Windows. Nothing here is sent anywhere.</li>
+<li>The app registers a keyboard shortcut (default Ctrl + Alt + N) that you can change or remove.</li>
+<li><strong>File tray</strong> (<code>shelf.txt</code>): only the paths of files you parked; the files are never copied or changed.</li>
+<li><strong>Links</strong> (<code>links.txt</code>) and <strong>messages</strong> (<code>messages.txt</code>) you save, and <strong>reminders</strong> (<code>events.txt</code>).</li>
+<li><strong>App time</strong> is off until you turn it on. It then counts seconds per app that is in front of other windows and saves only the app (process) name and seconds per day in <code>screentime.txt</code>, for the last 7 days. No window titles, no keystrokes, no screenshots.</li>
+<li><strong>Links and web search</strong> open your own browser only when you click, and only for http or https addresses. Windosnap itself makes no network connection.</li>
+<li><strong>App alerts from Windows notifications (on by default with App alerts)</strong>: Windosnap makes a short-lived copy of the notification list that Windows keeps for your account, in a temporary folder, and looks only at which app sent each new notification and whether it is a call. Message text is never kept, shown or sent. The copy is deleted right away. Turn it off under Live pop-ups, "Read Windows notifications".</li>
+<li><strong>Website logo for sound (optional, on by default)</strong>: when your browser plays sound and its window title shows YouTube, Spotify or a similar site, Windosnap downloads that site's own small icon (favicon.ico) once and keeps it in the <code>sitelogos</code> folder. Only the site itself is contacted, and nothing about you or what you watch is sent.</li>
+<li><strong>App logos</strong>: Windosnap reads the list of installed apps and their pictures from Windows (the Start menu "All apps" list) and keeps the pictures as small files in the <code>applogos</code> folder. Nothing is sent anywhere.</li>
+<li><strong>Translate copied text (optional, off by default)</strong>: when you switch it on, each short text you copy is sent to an online translation service (translate.googleapis.com) so it can be translated. Nothing is sent while it is off or while the privacy shield is on.</li>
+<li><strong>Wallpaper color (optional)</strong>: the app reads your wallpaper picture on this PC to pick a color. The picture is not saved or sent anywhere.</li>
+<li><strong>Automatic backup (optional)</strong>: writes a backup file into the folder you choose. If that folder is synced by a cloud service, that service handles the file.</li>
+<li><strong>Window groups, tidy, panic key and privacy shield</strong> work only on this PC. Group names and their apps are saved in <code>groups.txt</code>.</li>
+<li><strong>Download status</strong> looks at file names of running browser downloads in your Downloads folder; nothing is saved or sent.</li>
+<li><strong>Sound tab</strong> reads and changes volume settings of your speakers and apps through Windows.</li>
+<li><strong>Speed test (optional, only when you press "Test speed")</strong>: the app downloads and uploads test data to public speed-test servers for a few seconds: Fast.com / Netflix servers, Speedtest.net / Ookla servers and Cloudflare (speed.cloudflare.com), depending on the source you pick in Settings. Those servers see your IP address like any website you visit; the first two also look up a server near you. Cloudflare sees your IP address like any website you visit, see Cloudflare's own privacy policy. Windosnap stores only the last result in memory and sends nothing about you.</li>
+<li><strong>Update check (on by default, you can switch it off)</strong>: Windosnap reads one small text file from windosnap.com (its first line is a version number) when it starts, about every 6 hours, and when you press "Check now". If a newer version exists and automatic updates are on, it downloads and installs it. The server you chose sees your IP address and the app name and version; nothing else is sent.</li>
+<li><strong>Wi-Fi name (only if you use "Start on Wi-Fi")</strong>: Windosnap asks Windows for the name of the network this PC is connected to (the same information <code>netsh wlan show interfaces</code> shows). It is compared on this PC and saved only in a scene you set up; it is never sent anywhere.</li>
+<li><strong>App alerts and break reminders</strong>: Windows tells Windosnap when an app flashes its taskbar button; Windosnap reads that app's name and icon to show on the notch and keeps nothing. Break reminders use only how long ago you last touched the keyboard or mouse (never what you typed). Both stay on this PC.</li>
+<li><strong>Time machine, learned routines, restart rescue, break counts and captures</strong>: the time machine lives in memory only. Learned routines (<code>habits.txt</code>) keep app names and window positions for routines you could accept. Restart rescue (<code>session.txt</code>) keeps the paths of the programs that were open. Break counts (<code>wellness.txt</code>) are just numbers. Screenshots you take with quick capture are saved in the <code>captures</code> folder here. None of it is ever sent anywhere.</li>
+<li><strong>Scenes, app rules and backups</strong> are saved in the same folder (<code>scenes.txt</code>, <code>rules.txt</code>) and never leave your PC unless you export a backup yourself.</li>
+<li><strong>Stocks (optional, off by default)</strong>: when you switch Stocks on, the ticker symbols you typed are sent to a free price service about every 2 minutes. See the Stocks section below.</li>
+<li><strong>Weather (optional, off by default)</strong>: when you switch the module on and type a city, the city name is sent to open-meteo.com to find it, then its latitude and longitude are sent every 15 minutes to get the forecast. The server sees your IP address like any website. The city and its coordinates are saved in your settings file on this PC.</li>
+<li><strong>Now playing</strong>: the notch reads the titles of open windows (for example Spotify) on this PC to show what is playing. Nothing is stored or sent. The Previous, Play / Pause and Next buttons press the normal Windows media keys.</li>
+<li><strong>Installed apps list</strong>: the Apps page reads the names of installed programs from the Start menu and the Windows app lists on this PC, to let you switch them on or off. The list stays on this PC and is not saved or sent.</li>
+<li><strong>Most used apps</strong>: to put your most used programs first, the Apps page reads the usage counters Windows already keeps for your account (the Start menu's "UserAssist" list). It is only read on this PC to sort the list; it is not copied, saved or sent.</li>
+<li><strong>Sound visualizer</strong>: the notch asks Windows how loud the speakers are (a level from 0 to 1) to move the bars. No sound is recorded, stored or sent.</li>
+<li><strong>Analytics</strong>: graphs are kept in memory only and disappear when Windosnap closes.</li>
+<li><strong>Volume on the notch</strong> (can be switched off in Live pop-ups): the app reads the speaker volume and mute state from Windows to show "Volume 40%" when it changes. It never changes the volume and stores or sends nothing.</li>
+<li><strong>Reminders in Windows</strong> (off by default, "Notch + Windows"): a due reminder is also shown as a normal Windows notification from the tray icon.</li>
+<li><strong>Tint outline from wallpaper</strong> (off by default): the app reads your current desktop wallpaper file on your PC once, shrinks it to work out its average colour, and keeps only that colour in memory. The picture is never copied, stored or sent.</li>
+<li><strong>Export / import settings</strong> copy <code>settings.txt</code> to or from a place you choose.</li>
+<p>You can clear each of these on the Privacy page.</p>
+</ul>
+<h2>Screen time page and Network tab</h2>
+<p>The Screen time page shows the same app names and seconds as the App time gadget (off by default, kept for 7 days on this PC, never window titles). The Network tab on the notch shows live speed from Windows; it contacts speed-test servers only when you press "Test my network", as described under the speed test above.</p>
+<h2>Weather page</h2>
+<p>The Weather page is off by default. When you turn it on and choose a city, the city name (to find it) and then its latitude and longitude (to get the forecast) are sent to open-meteo.com. Nothing else is sent.</p>
+<h2>Stocks</h2>
+<p>The Stocks tab (Live Activities) is off by default. When you turn it on, the ticker symbols you typed are sent about every 2 minutes to a free price service (query1.finance.yahoo.com, and for plain US tickers as a backup stooq.com). Nothing else is sent, but those servers see your IP address like any website. The symbols and price alerts are saved in your settings file on this PC. Prices may be delayed and are for information only, not financial advice.</p>
+<h2>Convert page</h2>
+<p>The Convert page reads only the pictures you pick and writes new files where you choose (or into a Converted folder beside the original). It works only on this PC; nothing is sent anywhere. The Buy button opens your browser only when you press it.</p>
+<h2>What the app reads</h2>
+<p>It reads the list of open windows (title, process name, size and position) and your monitor layout, only to place windows where you left them. The Home page also reads processor use, memory use, free disk space and network traffic totals from Windows to draw live gauges; these numbers are shown on screen and are not saved or sent anywhere. It does not read the contents of windows, keystrokes or the files on your PC. The clipboard is read only by the optional clipboard history in the notch, described above.</p>
+<h2>Trial and license</h2>
+<ul>
+<li><strong>Trial clock</strong>: the first time Windosnap starts, it saves the date in a registry value and two small files on your PC, each tied to a one-way code of your PC. They are never sent anywhere.</li>
+<li><strong>Activating a license</strong>: when you press Activate, Windosnap sends your license key and a one-way code of your PC (a hash of the Windows machine id, not the machine id itself, no name, no files) to the Windosnap license server. The server uses them only to allow one PC per key and returns a signed receipt, which is saved in <code>license.dat</code> on your PC. "Move to another PC" sends the same two items to free the key.</li>
+<li><strong>Connection information</strong>: when your device or browser contacts Windosnap's website or licensing service, the hosting provider receives standard network metadata such as your IP address and request time to deliver and protect the service.</li>
+<li><strong>After activating</strong>: Windosnap checks the receipt on your PC and needs no internet connection for it. The license lasts one year. Windosnap quietly sends the same two items (key and one-way PC code) to the license server when it starts and about every 6 hours, to pick up a renewal if you paid one and to find out whether the key was refunded or cancelled. If you are offline, nothing happens and the app keeps working.</li>
+<li><strong>Payment</strong>: payments are handled by the seller named on the checkout page; Windosnap never sees your card details.</li>
+<li><strong>Your key by email</strong>: when the seller confirms your payment, the license server creates your key and emails it to the address you paid with. It keeps your key and a one-way code of your email (not the email itself) so it can send the key again if you use "Lost your key?" on the Buy page. That form sends only the email you type, once, to the license server.</li>
+</ul>
+<h2>Children</h2>
+<p>Windosnap is for people aged 13 and over. It is not meant for children under 13, and we do not knowingly collect information from them. The desktop app does not require an account and does not send general usage analytics. The licensing service processes the purchase or recovery email address as described above. If you are a parent and think a child under 13 has bought a key with your details, contact support@windosnap.com and we will cancel it.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published with the app and the date above updated.</p>
+<h2>Contact</h2>
+<p>Questions about privacy: Empire Hub Limited, <a href="mailto:support@windosnap.com">support@windosnap.com</a></p>
+<h2>This website</h2>
+<p>This website does not load third-party advertising or analytics scripts. Its pages use first-party website files. When you choose to buy, the Buy button opens the payment provider&rsquo;s checkout; the Lost Key form contacts Windosnap&rsquo;s licensing service.</p>
+</main>
+<footer class="wsf"><div class="wsf-in"><div class="wsf-l"><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms &amp; Conditions</a><a href="/contact.html">Contact</a><a href="https://www.youtube.com/@windosnap" target="_blank" rel="noopener">YouTube</a></div><div>&copy; 2026 Empire Hub Limited. All rights reserved.</div><div class="wsf-fine">Windosnap is not affiliated with Microsoft or with any app whose logo it shows on your own PC.</div></div></footer>
+
+</div>
+<script src="/js/store.js?v=s1"></script><script src="/js/site.js?v=n1"></script></body>
+</html>
