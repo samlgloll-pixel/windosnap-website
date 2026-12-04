@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta name="msvalidate.01" content="489901BF9A1F6E82AA15E701BCF1D30C">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Windosnap | Your windows, right where you left them</title>
+<meta name="description" content="Windosnap remembers where every app sits on every screen and puts it back, with a notch at the top of your screen for the tools you reach for all day.">
+<link rel="canonical" href="https://windosnap.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#F4F7FB">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Windosnap">
+<meta property="og:title" content="Windosnap | Your windows, right where you left them"><meta property="og:description" content="Windosnap remembers where every app sits on every screen and puts it back.">
+<meta property="og:url" content="https://windosnap.com/"><meta property="og:image" content="https://windosnap.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://windosnap.com/og-image.png">
+<link rel="stylesheet" href="/css/site.css?v=n4">
+<style>
+@font-face{font-family:ws;src:url(/fonts/ws-400.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:ws;src:url(/fonts/ws-500.woff) format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:ws;src:url(/fonts/ws-700.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:wsd;src:url(/fonts/wsd-700.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:wsd;src:url(/fonts/wsd-800.woff) format("woff");font-weight:800;font-display:swap}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 ws,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}img{max-width:100%;display:block}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:wsd,ws,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.08;margin:0}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--btn);color:var(--btn-ink);padding:8px 12px;border-radius:8px;z-index:9}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 15px ws,sans-serif;text-decoration:none;padding:12px 20px;border-radius:12px;background:var(--btn);color:var(--btn-ink);border:1px solid transparent;cursor:pointer}
+.btn.ghost{background:var(--card);color:var(--ink);border-color:var(--line)}
+.btn.yt{background:#FF0033;color:#fff}.btn svg{width:18px;height:18px;fill:currentColor}
+.crumb{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:26px 0 0;color:var(--mut);font-size:14px}
+.badge{background:var(--lime);color:var(--lime-ink);font-weight:700;font-size:12.5px;padding:3px 10px;border-radius:99px;text-decoration:none}
+.hero{padding:26px 0 40px}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.meta span{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:13.5px;font-weight:500;color:var(--mut)}.meta span:first-child{background:var(--lime);color:var(--lime-ink);border-color:transparent;font-weight:700}
+.hero h1{font-size:clamp(40px,6.4vw,72px);max-width:12.5em}
+.hero p.lead{font-size:clamp(18px,2vw,21px);color:var(--mut);max-width:40em;margin:18px 0 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}.req{margin:16px 0 0;font-size:14px;color:var(--mut)}
+.shot{margin-top:34px;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
+.cap{font-size:14px;color:var(--mut);margin:12px 4px 0}.cap b{color:var(--ink)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none}.tabs button{flex:none;font:600 14.5px ws,sans-serif;padding:9px 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--mut);cursor:pointer}.tabs button[aria-selected=true]{background:var(--btn);color:var(--btn-ink);border-color:transparent}
+section{padding:60px 0}
+.eyebrow{font:700 13px ws,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--mut);margin-bottom:10px}
+h2{font-size:clamp(30px,4.2vw,46px)}.sub{color:var(--mut);max-width:40em;margin:12px 0 0}
+.six{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+.tile small{display:inline-block;background:var(--soft);color:var(--mut);font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:99px}
+.tile h3{font-size:21px;margin:12px 0 6px}.tile p{margin:0;color:var(--mut);font-size:15.5px}
+.show{display:grid;grid-template-columns:1fr 1.15fr;gap:44px;align-items:center;padding:34px 0}
+.show.flip{grid-template-columns:1.15fr 1fr}.show.flip .txt{order:2}
+.show ul{margin:16px 0 0;padding:0;list-style:none}.show li{padding:6px 0 6px 28px;position:relative;color:var(--mut)}.show li:before{content:"";position:absolute;left:0;top:13px;width:14px;height:14px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 3px color-mix(in srgb,var(--lime) 30%,transparent)}
+.pic{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--card)}
+.watch{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+.vid{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);text-decoration:none;background:var(--card)}
+.vid span{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.72);color:#fff;font-weight:700;font-size:13.5px;padding:4px 10px;border-radius:8px}
+.vid:after{content:"";position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px;border-radius:50%;background:#FF0033 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M9 6.5v11l9-5.5z'/%3E%3C/svg%3E") center/30px no-repeat;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.dl{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow)}
+.dl img{width:84px;height:84px;border-radius:20px}
+.kv{display:grid;grid-template-columns:repeat(4,auto);gap:6px 28px}.kv div small{display:block;color:var(--mut);font-size:13px}.kv div b{font-size:17px}
+.guide{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.guide .tile h3{font-size:19px}.num{width:30px;height:30px;border-radius:50%;background:var(--lime);color:var(--lime-ink);display:grid;place-items:center;font-weight:800}
+.note{margin-top:18px;background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:18px 22px;color:var(--mut);font-size:15.5px}.note b{color:var(--ink)}
+.rel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow);margin-top:26px}.rel .v{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.rel h3{font-size:24px}.rel ul{margin:14px 0 0;padding-left:20px;color:var(--mut)}.rel li{margin:4px 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-top:10px}summary{cursor:pointer;font-weight:700}details p{margin:10px 0 0;color:var(--mut);font-size:16px}
+.end{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:56px 24px;box-shadow:var(--shadow)}.end p{color:var(--mut);margin:12px 0 24px}.end .cta{justify-content:center}
+@media(max-width:900px){.six,.guide{grid-template-columns:1fr 1fr}.show,.show.flip{grid-template-columns:1fr;gap:20px}.show.flip .txt{order:0}.watch{grid-template-columns:1fr 1fr}.dl{grid-template-columns:auto 1fr}.dl .btn{grid-column:1/-1;justify-content:center}.kv{grid-template-columns:repeat(2,auto)}}
+@media(max-width:560px){.six,.guide{grid-template-columns:1fr}.wrap{padding:0 16px}section{padding:44px 0}.btn{padding:12px 16px}.hero .cta .btn{flex:1 1 100%;justify-content:center}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wsh"><div class="wsh-bar">
+<a class="wsh-brand" href="/"><img src="/logo-mark.png" width="46" height="46" alt="">Windosnap</a>
+<div class="wsh-nav" role="navigation" aria-label="Main"><a href="/">Home</a><a href="/features.html">Features</a><a href="/notch.html">Notch guide</a><a href="/#pricing">Pricing</a><a href="/about.html">About</a><a href="/#faq">FAQ</a><a href="/whats-new.html">Changelog</a></div>
+<span class="wsh-soc"><a class="wsh-ic wsh-yt" href="https://www.youtube.com/@windosnap" target="_blank" rel="noopener" aria-label="Windosnap on YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2C.5 9 .5 12 .5 12s0 3 .5 4.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.5-1.8.5-4.8.5-4.8s0-3-.5-4.8zM9.8 15.2V8.8l5.6 3.2z"/></svg></a>
+<button type="button" class="wsh-ic" id="mode" aria-label="Switch light or dark"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.5 0-.9-.1-1.3A6 6 0 0 1 12 3z"/></svg></button></span>
+<a class="wsh-gs storebtn" href="/download.html">Get Started</a>
+</div></header>
+<main id="main"><div class="wrap">
+<div class="crumb"><span>Apps</span>›<span>Windows</span>›<b style="color:var(--ink)">Windosnap</b><a class="badge" href="/whats-new.html">New: dock, Launchpad and glass taskbar coming</a></div>
+<div class="hero">
+<div class="meta"><span>3 days free</span><span>Version 1.0.0.0</span><span>Windows 10 and 11</span></div>
+<h1>Your windows, right where you left them.</h1>
+<p class="lead">Windosnap remembers where every app sits on every screen and puts it back. A small notch at the top of your screen holds the tools you reach for all day. No account, no tracking.</p>
+<div class="cta"><a class="btn yt" href="https://www.youtube.com/@windosnap"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z"/></svg>Watch on YouTube</a><a class="btn ghost" href="#features">What it does ↓</a><a class="btn" href="/download.html">Get Started</a></div>
+<p class="req">Runs on Windows 10 and 11. One PC per licence. $3.99 a year after 3 free days.</p>
+<div class="lap"><div class="lap-lid"><i class="lap-cam"></i><div class="lap-screen" style="aspect-ratio:1100/670" data-w="1100" data-h="670"><iframe data-src="/demo-app.html" title="Windosnap app playing a live demo" loading="lazy" tabindex="0"></iframe></div></div><div class="lap-base"></div></div>
+<div class="phone"><video src="/video/m-notch-1.mp4" poster="/video/m-notch-1.webp" muted loop playsinline autoplay preload="metadata" aria-label="Windosnap app playing a live demo"></video></div>
+<p class="cap"><b>Everything in this laptop is playable.</b> Watch it run by itself, or click anywhere to take over.</p>
+</div>
+<div class="tabs" role="tablist" id="tabs">
+<button role="tab" aria-selected="true" data-i="/images/real/notch-home.webp" data-t="The notch." data-d="Hover over it and it opens. Move away and it tucks itself back in.">Notch</button>
+<button role="tab" aria-selected="false" data-i="/images/real/app-widgets.webp" data-t="Widgets." data-d="Pick the cards you want: clock, weather, stocks, clipboard and more.">Widgets</button>
+<button role="tab" aria-selected="false" data-i="/images/real/notch-nowplaying.webp" data-t="Now playing." data-d="Play, pause and skip for any media player, right from the notch.">Music</button>
+<button role="tab" aria-selected="false" data-i="/images/real/app-alerts.webp" data-t="App alerts." data-d="The app's own logo pops out of the notch when a message arrives.">Alerts</button>
+<button role="tab" aria-selected="false" data-i="/images/real/app-breaks.webp" data-t="Breaks." data-d="Stand-up and water reminders, with Windos the mascot.">Breaks</button>
+<button role="tab" aria-selected="false" data-i="/images/real/app-glow-styles.webp" data-t="Edge light." data-d="A slow, soft light around the edge, in the colours you choose.">Edge light</button>
+<button role="tab" aria-selected="false" data-i="/images/real/notch-calendar.webp" data-t="Calendar." data-d="A month at a glance without opening another window.">Calendar</button>
+</div>
+<div class="shot"><img id="big" src="/images/real/notch-home.webp" alt="The Windosnap notch open on the desktop" width="1280" height="719"></div>
+<p class="cap" id="capt"><b>The notch.</b> Hover over it and it opens. Move away and it tucks itself back in.</p>
+
+
+<section id="play"><div class="wrap">
+<div class="eyebrow">The app</div>
+<h2>Play with the whole app.</h2>
+<p class="sub">Click around the real app: Home, Notch, Widgets, Live Activities and more. Pick an edge light colour and watch the glow change.</p>
+<div style="margin-top:28px"><div class="lap"><div class="lap-lid"><i class="lap-cam"></i><div class="lap-screen" style="aspect-ratio:1100/744" data-w="1100" data-h="744"><iframe data-src="/demo-notch.html" title="Windosnap whole app demo" loading="lazy" tabindex="0"></iframe></div></div><div class="lap-base"></div></div>
+<div class="phone"><video src="/video/m-notch-2.mp4" poster="/video/m-notch-2.webp" muted loop playsinline autoplay preload="metadata" aria-label="Windosnap whole app demo"></video></div></div>
+</div></section>
+<section id="features"><div class="eyebrow">Features</div><h2>Six things Windosnap does.</h2>
+<div class="six">
+<div class="tile"><small>Memory</small><h3>Windows stay put</h3><p>Position, size and maximized state for every app, separately for each screen setup.</p></div>
+<div class="tile"><small>Notch</small><h3>Tools at the top</h3><p>Clipboard history, timers, notes, weather, stocks, files and a launcher.</p></div>
+<div class="tile"><small>Alerts</small><h3>Logos that pop out</h3><p>Message alerts with the app's own logo, plus break and water reminders.</p></div>
+<div class="tile"><small>Music</small><h3>Play and pause</h3><p>Controls for any media player, and a sound visualizer on the closed notch.</p></div>
+<div class="tile"><small>Games</small><h3>Gaming protection</h3><p>Windosnap steps aside while your games and full-screen apps run.</p></div>
+<div class="tile"><small>Private</small><h3>Stays on your PC</h3><p>No account and no tracking. See and clear everything it keeps.</p></div>
+</div>
+
+<div class="show" id="notch"><div class="txt"><div class="eyebrow">Window memory</div><h2>Close it. Open it. It is back.</h2><p class="sub">Windosnap saves where each window sits and puts it back the next time the app opens, on the same screen.</p><ul><li>A separate layout for each monitor setup</li><li>Scenes: named arrangements, with undo</li><li>Restart rescue after Windows restarts</li></ul></div><div class="pic"><img src="/images/feat/window-memory.webp" alt="Window memory in Windosnap" loading="lazy"></div></div>
+
+<div class="show flip"><div class="txt"><div class="eyebrow">The notch</div><h2>A small notch that opens into a toolbox.</h2><p class="sub">Clock, timers, notes, clipboard history, weather, stocks, a file tray and an app launcher, one hover away.</p><ul><li>Reminders that pop out of the notch</li><li>Speed test that picks the fastest server</li><li>Any file converter and a PDF maker</li></ul></div><div class="pic"><img src="/images/real/app-tools.webp" alt="Tools inside Windosnap" loading="lazy"></div></div>
+
+<div class="show"><div class="txt"><div class="eyebrow">Edge light</div><h2>A soft light around the edge.</h2><p class="sub">Slow, quiet and in your colours. It can follow your music, too.</p></div><div class="pic"><img src="/images/feat/edge-light.webp" alt="Edge light" loading="lazy"></div></div>
+</section>
+
+<section id="mac"><div class="eyebrow">Mac style</div><h2>The Mac look, on Windows 11.</h2><p class="sub">Switch the dock to Mac style and get six things that feel like a Mac. Pictures below are drawn from our own app.</p><div class="mac-grid"><figure class="mac-card"><div class="lap2"><div class="lap2-lid"><i class="lap-cam"></i><div class="ms "><div class="ms-dunes"></div><div class="ms-bar"><b></b><span>Finder</span><span>File</span><span>Edit</span><span>View</span><em class="ms-notch"></em><u>Wi-Fi</u><u>93%</u><u>11:14</u></div><div class="ms-wcol"><div class="w cal"><b>4</b><small>Friday</small></div><div class="w clk"><i></i></div><div class="w tmr"><b>05:00</b><small>Timer</small></div><div class="w mus"><b>Now playing</b><small>Play · Next</small></div></div><div class="ms-dock"><i style="background:#2f80ed"></i><i style="background:#27ae60"></i><i style="background:#f2994a"></i><i style="background:#eb5757"></i><i style="background:#9b51e0"></i><i style="background:#56ccf2"></i><i style="background:#f2c94c"></i><i style="background:#6fcf97"></i><i style="background:#bb6bd9"></i><i style="background:#2d9cdb"></i><i style="background:#ff7a59"></i><i style="background:#4f5d75"></i></div></div></div><div class="lap-base"></div></div><figcaption><b>The Mac dock, on Windows 11.</b> A dock and menu bar for your desktop.</figcaption></figure><figure class="mac-card"><div class="lap2"><div class="lap2-lid"><i class="lap-cam"></i><div class="ms "><div class="ms-dunes"></div><div class="ms-bar"><b></b><span>Finder</span><span>File</span><span>Edit</span><span>View</span><em class="ms-notch"></em><u>Wi-Fi</u><u>93%</u><u>11:14</u></div><div class="ms-wcol"><div class="w cal"><b>4</b><small>Friday</small></div><div class="w clk"><i></i></div><div class="w tmr"><b>05:00</b><small>Timer</small></div><div class="w mus"><b>Now playing</b><small>Play · Next</small></div></div><div class="ms-dock mag"><i style="--s:1;background:#2f80ed"></i><i style="--s:1;background:#27ae60"></i><i style="--s:1.08;background:#f2994a"></i><i style="--s:1.25;background:#eb5757"></i><i style="--s:1.55;background:#9b51e0"></i><i style="--s:1.9;background:#56ccf2"></i><i style="--s:1.55;background:#f2c94c"></i><i style="--s:1.25;background:#6fcf97"></i><i style="--s:1.08;background:#bb6bd9"></i><i style="--s:1;background:#2d9cdb"></i><i style="--s:1;background:#ff7a59"></i><i style="--s:1;background:#4f5d75"></i></div></div></div><div class="lap-base"></div></div><figcaption><b>Magnifying dock.</b> Icons grow as you move across them.</figcaption></figure><figure class="mac-card"><div class="lap2"><div class="lap2-lid"><i class="lap-cam"></i><div class="ms "><div class="ms-dunes"></div><div class="ms-bar"><b></b><span>Finder</span><span>File</span><span>Edit</span><span>View</span><em class="ms-notch"></em><u>Wi-Fi</u><u>93%</u><u>11:14</u></div><div class="ms-wcol"><div class="w cal"><b>4</b><small>Friday</small></div><div class="w clk"><i></i></div><div class="w tmr"><b>05:00</b><small>Timer</small></div><div class="w mus"><b>Now playing</b><small>Play · Next</small></div></div><div class="ms-lp"><h6>Applications</h6><div><i style="background:#2f80ed"></i><i style="background:#27ae60"></i><i style="background:#f2994a"></i><i style="background:#eb5757"></i><i style="background:#9b51e0"></i><i style="background:#56ccf2"></i><i style="background:#f2c94c"></i><i style="background:#6fcf97"></i><i style="background:#bb6bd9"></i><i style="background:#2d9cdb"></i><i style="background:#ff7a59"></i><i style="background:#4f5d75"></i><i style="background:#2f80ed"></i><i style="background:#27ae60"></i><i style="background:#f2994a"></i><i style="background:#eb5757"></i><i style="background:#9b51e0"></i><i style="background:#56ccf2"></i><i style="background:#f2c94c"></i><i style="background:#6fcf97"></i><i style="background:#bb6bd9"></i><i style="background:#2d9cdb"></i><i style="background:#ff7a59"></i><i style="background:#4f5d75"></i></div></div><div class="ms-dock"><i style="background:#2f80ed"></i><i style="background:#27ae60"></i><i style="background:#f2994a"></i><i style="background:#eb5757"></i><i style="background:#9b51e0"></i><i style="background:#56ccf2"></i><i style="background:#f2c94c"></i><i style="background:#6fcf97"></i><i style="background:#bb6bd9"></i><i style="background:#2d9cdb"></i><i style="background:#ff7a59"></i><i style="background:#4f5d75"></i></div></div></div><div class="lap-base"></div></div><figcaption><b>Launchpad.</b> All your apps in one place.</figcaption></figure><figure class="mac-card"><div class="lap2"><div class="lap2-lid"><i class="lap-cam"></i><div class="ms "><div class="ms-dunes"></div><div class="ms-bar"><b></b><span>Finder</span><span>File</span><span>Edit</span><span>View</span><em class="ms-notch"></em><u>Wi-Fi</u><u>93%</u><u>11:14</u></div><div class="ms-wcol"><div class="w cal"><b>4</b><small>Friday</small></div><div class="w clk"><i></i></div><div class="w tmr"><b>05:00</b><small>Timer</small></div><div class="w mus"><b>Now playing</b><small>Play · Next</small></div></div><div class="ms-cc"><div class="t on"></div><div class="t"></div><div class="t"></div><div class="t on"></div><div class="t"></div><div class="t"></div><div class="sl"><i style="width:62%"></i></div><div class="sl"><i style="width:40%"></i></div></div><div class="ms-dock"><i style="background:#2f80ed"></i><i style="background:#27ae60"></i><i style="background:#f2994a"></i><i style="background:#eb5757"></i><i style="background:#9b51e0"></i><i style="background:#56ccf2"></i><i style="background:#f2c94c"></i><i style="background:#6fcf97"></i><i style="background:#bb6bd9"></i><i style="background:#2d9cdb"></i><i style="background:#ff7a59"></i><i style="background:#4f5d75"></i></div></div></div><div class="lap-base"></div></div><figcaption><b>Control Center.</b> Quick settings from the menu bar.</figcaption></figure><figure class="mac-card"><div class="lap2"><div class="lap2-lid"><i class="lap-cam"></i><div class="ms "><div class="ms-dunes"></div><div class="ms-bar"><b></b><span>Finder</span><span>File</span><span>Edit</span><span>View</span><em class="ms-notch"></em><u>Wi-Fi</u><u>93%</u><u>11:14</u></div><div class="ms-wp"><h6>Widgets</h6><div class="lst"><span>Clock</span><span>Calendar</span><span>Weather</span><span>Timer</span><span>Notes</span><span>Battery</span><span>Media</span><span>System</span><span>Stocks</span><span>Reminders</span><span>Quick Look</span><span>Screen Time</span></div><div class="pv"><i></i></div></div><div class="ms-wcol"><div class="w cal"><b>4</b><small>Friday</small></div><div class="w clk"><i></i></div><div class="w tmr"><b>05:00</b><small>Timer</small></div><div class="w mus"><b>Now playing</b><small>Play · Next</small></div></div><div class="ms-dock"><i style="background:#2f80ed"></i><i style="background:#27ae60"></i><i style="background:#f2994a"></i><i style="background:#eb5757"></i><i style="background:#9b51e0"></i><i style="background:#56ccf2"></i><i style="background:#f2c94c"></i><i style="background:#6fcf97"></i><i style="background:#bb6bd9"></i><i style="background:#2d9cdb"></i><i style="background:#ff7a59"></i><i style="background:#4f5d75"></i></div></div></div><div class="lap-base"></div></div><figcaption><b>Widgets.</b> Calendar, clock, weather, timer, music and more, right on your desktop.</figcaption></figure><figure class="mac-card"><div class="lap2"><div class="lap2-lid"><i class="lap-cam"></i><div class="ms wp"><div class="ms-walls"><i style="background:linear-gradient(90deg,#ff965a,#782850)"></i><i style="background:linear-gradient(70deg,#46288c,#f078aa)"></i><i style="background:linear-gradient(95deg,#143c78,#0a1432)"></i><i style="background:linear-gradient(60deg,#c8fae6,#3caaa0)"></i><i style="background:linear-gradient(100deg,#121428,#05050e)"></i><i style="background:linear-gradient(45deg,#ffdcbe,#ff7882)"></i></div></div></div><div class="lap-base"></div></div><figcaption><b>Wallpapers.</b> Mac and Windows share the same wallpapers.</figcaption></figure></div></section>
+<section id="about"><div class="eyebrow">Watch it work</div><h2>See it in action.</h2><p class="sub">Short clips on our YouTube channel.</p>
+<div class="watch">
+<a class="vid" href="https://www.youtube.com/@windosnap"><img src="/video/notch-tools-poster.webp" alt="" loading="lazy"><span>Demo</span></a>
+<a class="vid" href="https://www.youtube.com/@windosnap"><img src="/video/app-breaks-poster.webp" alt="" loading="lazy"><span>Breaks</span></a>
+<a class="vid" href="https://www.youtube.com/@windosnap"><img src="/video/app-glow-styles-poster.webp" alt="" loading="lazy"><span>Edge light</span></a>
+<a class="vid" href="https://www.youtube.com/@windosnap"><img src="/images/real/notch-closed.webp" alt="" loading="lazy"><span>Notch</span></a>
+</div>
+<p style="margin-top:20px"><a class="btn yt" href="https://www.youtube.com/@windosnap"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z"/></svg>Open our YouTube channel</a></p></section>
+
+<section id="pricing"><div class="dl" id="download"><img src="/logo-mark.png" alt="Windosnap icon"><div><h2 style="font-size:30px">Free for 3 days.</h2><div class="kv" style="margin-top:12px"><div><small>Price</small><b>$3.99 a year</b></div><div><small>Version</small><b>1.0.0.0</b></div><div><small>Runs on</small><b>Windows 10, 11</b></div><div><small>Needs</small><b>No account</b></div></div></div><a class="btn" href="/download.html">Get Started</a></div>
+<p class="cap" style="margin-top:14px">One PC per licence. Refund within 24 hours of buying; after 24 hours, no refunds.</p>
+<div class="guide">
+<div class="tile"><span class="num">1</span><h3>Download</h3><p>Press Get Started and run the setup. It installs in seconds, with no questions.</p></div>
+<div class="tile"><span class="num">2</span><h3>Use it</h3><p>Open your apps as normal. Windosnap puts them where you left them.</p></div>
+<div class="tile"><span class="num">3</span><h3>Keep it</h3><p>After 3 free days, a licence is $3.99 a year, sent by email. It works offline.</p></div>
+</div>
+<div class="note"><b>Windows warns about a new app?</b> A brand-new app can show a "Windows protected your PC" screen. Choose <b>More info</b>, then <b>Run anyway</b>. Windosnap is made by Empire Hub Limited.</div></section>
+
+<section id="new"><div class="eyebrow">Changelog</div><h2>What's new.</h2>
+<div class="rel"><div class="v"><h3>Version 1.0.0.0</h3><span class="badge">Current</span><span style="color:var(--mut)">November 2026</span></div><ul><li>Window memory for each app and monitor setup, with scenes.</li><li>Gaming protection, the notch, message alerts, break reminders and Windos.</li><li>Edge light, themes, backups, hotkeys, file converter and PDF maker.</li><li>A Sound page and a play / pause button on the closed notch.</li><li>A faster speed test that picks the quickest server itself.</li></ul></div></section>
+
+<section id="faq"><div class="eyebrow">Questions</div><h2>Good to know.</h2>
+<details open><summary>Is there a free trial?</summary><p>Yes. 3 days free, then $3.99 a year for one PC. You get a licence key by email and activate it once. It then works offline.</p></details>
+<details><summary>Is it a subscription?</summary><p>Yes, a small one: $3.99 a year, renewing until you cancel on the seller's checkout page. You keep Windosnap until the year you paid for ends.</p></details>
+<details><summary>Does it work with programs running as administrator?</summary><p>No. Windows stops normal apps from moving those windows, so Windosnap leaves them alone.</p></details>
+<details><summary>What does "one device" mean?</summary><p>Your licence covers one computer. To move it, press "Move to another PC" in Windosnap on the first one, then activate your key on the new PC.</p></details>
+<details><summary>Is Windosnap made by Microsoft?</summary><p>No. Windosnap is not affiliated with Microsoft or with any app whose logo it shows on your own PC.</p></details>
+</section>
+
+<section><div class="end"><h2>Your windows, right where you left them.</h2><p>3 days free. No account needed.</p><div class="cta"><a class="btn" href="/download.html">Get Started</a><a class="btn yt" href="https://www.youtube.com/@windosnap"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z"/></svg>Watch on YouTube</a></div></div></section>
+</div></main>
+<footer class="wsf"><div class="wsf-in"><div class="wsf-l"><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms &amp; Conditions</a><a href="/contact.html">Contact</a><a href="https://www.youtube.com/@windosnap" target="_blank" rel="noopener">YouTube</a></div><div>&copy; 2026 Empire Hub Limited. All rights reserved.</div><div class="wsf-fine">Windosnap is not affiliated with Microsoft or with any app whose logo it shows on your own PC.</div></div></footer>
+<script src="/js/site.js?v=n1"></script>
+<script src="/js/store.js?v=s1"></script>
+</body></html>
