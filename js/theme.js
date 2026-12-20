@@ -12,3 +12,5 @@ a.parentNode.insertBefore(b,a);}
 if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',ready);else ready();})();
 
 /* v2 */
+
+/*1.2.2.0*/

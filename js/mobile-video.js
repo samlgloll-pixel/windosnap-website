@@ -10,3 +10,5 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 c._load=load;c.addEventListener('click',function(){if(c.classList.contains('tap')||v.paused){v.muted=false;b.textContent='Sound on';b.classList.add('on');if(!v.dataset.ready){load()}else{go()}return}
 v.muted=!v.muted;b.textContent=v.muted?'Tap for sound':'Sound on';b.classList.toggle('on',!v.muted)})})}
 setup();window.addEventListener('load',function(){setTimeout(function(){cards.forEach(function(c){if(c._load)c._load()})},300)});if(m.addEventListener)m.addEventListener('change',setup)}catch(e){}})();
+
+/*1.2.2.0*/

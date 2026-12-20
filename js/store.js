@@ -4,3 +4,5 @@ function go(){var l=document.querySelectorAll('a.storebtn');for(var i=0;i<l.leng
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
 
 /* v2 */
+
+/*1.2.2.0*/
