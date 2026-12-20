@@ -8,7 +8,7 @@ body{padding-left:0!important;padding-right:0!important;margin:0}
 .wsh-bar{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:26px;height:86px;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
 .wsh-brand{display:flex;align-items:center;gap:12px;font:800 29px/1 wsd,"WS Display",ws,sans-serif;letter-spacing:-.02em;color:var(--ink)!important;text-decoration:none!important;-webkit-text-fill-color:currentColor;background:none}
 .wsh-brand img{width:46px;height:46px;background:#0E1116;border-radius:13px;padding:4px;display:block}
-.wsh-nav{display:flex;gap:2px;flex:1;margin-left:10px}
+.wsh-nav{display:flex;gap:2px;flex:1;margin-left:10px;justify-content:center}
 .wsh-nav a{color:var(--ink)!important;text-decoration:none!important;font-weight:700;font-size:17.5px;padding:11px 14px;border-radius:12px;white-space:nowrap}
 .wsh-nav a:hover{background:var(--soft)}
 .wsh-soc{display:flex;gap:6px;align-items:center}
@@ -17,7 +17,34 @@ body{padding-left:0!important;padding-right:0!important;margin:0}
 a.wsh-gs,.wsh-gs{display:inline-flex;align-items:center;font:800 17.5px/1 ws,"WS Sans","Segoe UI",sans-serif;padding:16px 28px;border-radius:14px;background:var(--btn)!important;color:var(--btn-ink)!important;text-decoration:none!important;border:0!important;white-space:nowrap;box-shadow:none}
 a.wsh-gs:hover{opacity:.88;filter:none!important}
 @media(max-width:1000px){.wsh-bar{flex-wrap:wrap;height:auto;gap:8px 12px;padding-top:12px;padding-bottom:10px}.wsh-brand{font-size:26px}.wsh-soc{order:1;margin-left:auto}.wsh-gs{order:2}.wsh-nav{order:5;flex-basis:100%;margin:0 -6px;overflow-x:auto;scrollbar-width:none}.wsh-nav::-webkit-scrollbar{display:none}.wsh-nav a{font-size:16.5px;padding:9px 12px}}
-@media(max-width:560px){.wsh-bar{gap:6px 8px;padding-left:max(14px,env(safe-area-inset-left,0px));padding-right:max(14px,env(safe-area-inset-right,0px))}.wsh-brand img{width:36px;height:36px;border-radius:11px}.wsh-brand{font-size:21px;gap:8px}.wsh-yt{display:none}.wsh-ic{width:42px;height:42px}a.wsh-gs,.wsh-gs{padding:12px 15px;font-size:15.5px}}
+@media(max-width:560px){.wsh-bar{gap:6px 8px;padding-left:max(14px,env(safe-area-inset-left,0px));padding-right:max(14px,env(safe-area-inset-right,0px))}.wsh-brand img{width:36px;height:36px;border-radius:11px}.wsh-brand{font-size:21px;gap:8px}.wsh-ic{width:42px;height:42px}a.wsh-gs,.wsh-gs{padding:12px 15px;font-size:15.5px}}
+/* header fix: the brand, icons and Get Started never shrink; only the menu may give way (it scrolls sideways
+   instead of pushing Get Started off screen). Between 1001 and 1439 px the header is a little tighter so it all fits. */
+.wsh-brand,.wsh-soc,.wsh-gs{flex-shrink:0}
+.wsh-nav{min-width:0;overflow-x:auto;scrollbar-width:none}.wsh-nav::-webkit-scrollbar{display:none}
+@media(min-width:1001px) and (max-width:1599px){.wsh-bar{gap:14px}.wsh-brand{font-size:26px;gap:10px}.wsh-brand img{width:42px;height:42px}.wsh-nav{margin-left:0}.wsh-nav a{font-size:16px;padding:10px 9px}a.wsh-gs,.wsh-gs{padding:14px 22px;font-size:16.5px}}
+@media(min-width:1001px) and (max-width:1150px){.wsh-bar{gap:8px;padding-left:16px;padding-right:16px}.wsh-brand{font-size:24px;gap:8px}.wsh-brand img{width:38px;height:38px}.wsh-nav a{font-size:15px;padding:9px 7px}a.wsh-gs,.wsh-gs{padding:13px 17px;font-size:15.5px}}
+/* follow Windosnap: YouTube, Instagram, X and TikTok icons in the header on every screen size */
+.wsh-fol{display:flex;gap:0;align-items:center;flex-shrink:0}
+.wsh-fol .wsh-ic{width:34px;height:36px;border-radius:10px}.wsh-fol .wsh-ic svg{width:18px;height:18px}
+@media(min-width:1440px) and (max-width:1599px){.wsh-bar{gap:10px}.wsh-nav a{padding:10px 8px}}
+@media(min-width:1001px) and (max-width:1439px){.wsh-fol .wsh-ic{width:31px}}
+/* 1001-1279 px: not enough room for one row, so the menu moves to a second row (as on iPad) */
+@media(min-width:1001px) and (max-width:1279px){.wsh-bar{flex-wrap:wrap;height:auto;gap:8px 12px;padding-top:12px;padding-bottom:10px}.wsh-soc{order:1;margin-left:auto}.wsh-gs{order:2}.wsh-nav{order:5;flex-basis:100%;margin:0}}
+/* phones: the icons sit at the start of the menu row, so Get Started keeps its place on the top row */
+@media(max-width:640px){.wsh-soc{display:contents}.wsh-soc>.wsh-ic{order:1;margin-left:auto}.wsh-gs{order:2}.wsh-fol{order:4}.wsh-fol .wsh-ic{width:32px;height:34px}.wsh-fol .wsh-ic svg{width:17px;height:17px}.wsh-nav{order:5;flex:1 1 0;flex-basis:0;min-width:0;margin:0 -6px 0 0}.wsh-bar::after{content:"";order:3;flex-basis:100%;height:0;margin-top:-6px}.wsh-fol{padding-right:6px;border-right:1px solid var(--line)}}
+/* the menu stays centred when it fits, but starts at Home when it has to scroll (centring cut off its first links) */
+.wsh-nav{justify-content:flex-start}.wsh-nav a:first-child{margin-left:auto}.wsh-nav a:last-child{margin-right:auto}
+/* follow Windosnap: a row above the footer on every screen size */
+.wsfol{margin-top:70px;font-family:ws,"WS Sans","Segoe UI",system-ui,sans-serif;line-height:1.2}
+.wsfol-in{max-width:1160px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;flex-wrap:wrap;gap:14px 26px}
+.wsfol-t{margin:0;font:800 21px/1.2 wsd,"WS Display",ws,sans-serif;letter-spacing:-.01em;color:var(--ink)}
+.wsfol-row{display:flex;flex-wrap:wrap;gap:10px}
+.wsfol-row a{display:inline-flex;align-items:center;gap:9px;padding:10px 16px 10px 13px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)!important;-webkit-text-fill-color:currentColor;text-decoration:none!important;font:700 15.5px/1 ws,"WS Sans","Segoe UI",sans-serif;box-shadow:none}
+.wsfol-row a:hover{background:var(--soft)}
+.wsfol-row svg{width:20px;height:20px;fill:currentColor;flex:none}
+.wsfol+.wsf{margin-top:28px}
+@media(max-width:560px){.wsfol-in{gap:12px}.wsfol-t{flex-basis:100%;text-align:center;font-size:19px}.wsfol-row{flex-basis:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px}.wsfol-row a{justify-content:center;padding:12px 10px}}
 /* footer */
 .wsf{border-top:1px solid var(--line);margin-top:70px;padding:30px 0 40px;color:var(--mut);font:400 14.5px/1.6 ws,"WS Sans","Segoe UI",sans-serif;background:none;display:block}
 .wsf-in{max-width:1160px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px))}
@@ -51,11 +78,14 @@ html,body{overflow-x:clip}
 .phone{display:none;margin:26px auto 0;width:min(100%,330px);aspect-ratio:9/16;border-radius:30px;overflow:hidden;border:6px solid #0b0c0f;box-shadow:var(--shadow);background:#0b0c0f}
 .phone video{width:100%;height:100%;object-fit:cover;display:block}
 @media(max-width:700px){.lap{display:none}.phone{display:block}}
+/* home page notch pictures (tabs, picture, caption): same width as the laptop demos, centred on the same line */
+#tabs,.shot,#capt{max-width:1100px;margin-left:auto;margin-right:auto}
+@media(min-width:1300px){#tabs,.shot,#capt{max-width:min(78vw,1500px)}}
 
 /* wide screens: use the room instead of leaving empty bands on both sides (laptop/desktop only) */
 @media(min-width:1300px){
   .wsh-bar{max-width:min(94vw,1880px)}
-  .wsf-in{max-width:min(94vw,1880px)}
+  .wsf-in,.wsfol-in{max-width:min(94vw,1880px)}
   html body .wrap,html body>.wrap,html body .wrap.wide,html body main .wrap{max-width:min(94vw,1880px)!important}
   .lap{max-width:min(78vw,1500px)}
   .hero p.lead{max-width:48em}
@@ -83,3 +113,29 @@ html,body{overflow-x:clip}
 .ms-wp{position:absolute;left:24%;right:6%;top:14%;bottom:20%;border-radius:1em;background:rgba(24,24,30,.82);color:#fff;padding:1em;display:grid;grid-template-columns:1fr 1.4fr;gap:1em;overflow:hidden}.ms-wp h6{grid-column:1/3;margin:0;font-size:1.2em}.ms-wp .lst{display:grid;grid-template-columns:1fr 1fr;gap:.5em;align-content:start;font-size:.95em;opacity:.85}.ms-wp .pv i{display:block;aspect-ratio:1;width:70%;margin:auto;border-radius:50%;background:#1b1c22;border:3px solid #666}
 .ms.wp{background:#15161b}.ms-walls{position:absolute;inset:8% 6%;display:grid;grid-template-columns:repeat(3,1fr);gap:4%}.ms-walls i{display:block;border-radius:.7em;box-shadow:0 2px 6px rgba(0,0,0,.4)}
 .ms-bar span,.ms-bar u,.ms-bar b{display:none}.ms-bar{background:none}.ms:has(.ms-lp) .ms-wcol,.ms:has(.ms-wp) .ms-wcol{display:none}
+
+/* release cards (generated by RELEASE-KIT/publish_release.py) */
+.newsec{padding:56px 0 8px}.newsec .sub{color:var(--mut);max-width:44em;margin:8px 0 0}
+.newgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:26px}
+.newc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;box-shadow:var(--shadow)}
+.newc .flab{display:inline-block;background:var(--lime);color:var(--lime-ink);border-radius:99px;padding:2px 11px;font-size:.78rem;font-weight:700}
+.newc h3{margin:12px 0 6px;font-size:1.15rem}.newc p{margin:0;color:var(--mut);font-size:.98rem;line-height:1.55}
+.newmore{margin:20px 0 0}.newmore a{font-weight:600}
+.badge.soon{background:transparent;border:1.5px dashed var(--line);color:var(--mut)}
+.rel-card.soon:before{background:var(--bg);border:3px solid var(--line)}
+
+/* theme picker: System, Light, Dark, OLED */
+:root[data-oled="1"]{--bg:#000;--card:#0A0B0D;--soft:#101114;--line:#1D1F25;--panel:#0A0B0D;--shadow:0 1px 2px rgba(0,0,0,.6),0 8px 30px rgba(0,0,0,.5)}
+:root[data-oled="1"] body{background:#000}
+.thmpop{position:absolute;top:calc(100% + 10px);right:0;z-index:80;background:#14171d;color:#e9edf3;border:1px solid #2a2f3a;border-radius:16px;padding:12px 14px 14px;box-shadow:0 18px 50px rgba(0,0,0,.45);min-width:292px;font-family:ws,"WS Sans","Segoe UI",system-ui,sans-serif}
+.thmpop[hidden]{display:none}
+.thmlab{font-size:12px;letter-spacing:.09em;color:#9aa4b4;font-weight:700;margin:0 2px 9px}
+.thmseg{display:flex;gap:2px;background:#0d1015;border:1px solid #262b35;border-radius:999px;padding:4px}
+.thmseg button{flex:1;border:0;background:none;color:#e9edf3;font:700 15px/1 inherit;font-family:inherit;padding:11px 8px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.thmseg button:hover{background:#1b2029}
+.thmseg button.on{background:#1472e0;color:#fff}
+@media(max-width:560px){.thmpop{position:fixed;left:14px;right:14px;top:70px;min-width:0}}
+
+/* edge-light colour row: nudged up a little */
+.cw{position:relative;top:-16px}
+
