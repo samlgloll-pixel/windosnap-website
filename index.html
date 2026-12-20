@@ -13,9 +13,9 @@
 <meta name="theme-color" content="#F4F7FB">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Windosnap">
 <meta property="og:title" content="Windosnap | Your windows, right where you left them"><meta property="og:description" content="Windosnap remembers where every app sits on every screen and puts it back.">
-<meta property="og:url" content="https://windosnap.com/"><meta property="og:image" content="https://windosnap.com/og-image.png">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://windosnap.com/og-image.png">
-<link rel="stylesheet" href="/css/site.css?v=n4">
+<meta property="og:url" content="https://windosnap.com/"><meta property="og:image" content="https://windosnap.com/og-image.png?v=2">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://windosnap.com/og-image.png?v=2">
+<link rel="stylesheet" href="/css/site.css?v=n5">
 <style>
 @font-face{font-family:ws;src:url(/fonts/ws-400.woff) format("woff");font-weight:400;font-display:swap}
 @font-face{font-family:ws;src:url(/fonts/ws-500.woff) format("woff");font-weight:500;font-display:swap}
@@ -33,12 +33,12 @@ h1,h2,h3{font-family:wsd,ws,sans-serif;font-weight:800;letter-spacing:-.02em;lin
 .btn.yt{background:#FF0033;color:#fff}.btn svg{width:18px;height:18px;fill:currentColor}
 .crumb{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:26px 0 0;color:var(--mut);font-size:14px}
 .badge{background:var(--lime);color:var(--lime-ink);font-weight:700;font-size:12.5px;padding:3px 10px;border-radius:99px;text-decoration:none}
-.hero{padding:26px 0 40px}
+.hero{padding:26px 0 40px}.hero{text-align:center}.hero h1,.hero p.lead{margin-left:auto!important;margin-right:auto!important}.hero .meta,.hero .cta{justify-content:center}.crumb{justify-content:center}
 .meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.meta span{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:13.5px;font-weight:500;color:var(--mut)}.meta span:first-child{background:var(--lime);color:var(--lime-ink);border-color:transparent;font-weight:700}
 .hero h1{font-size:clamp(40px,6.4vw,72px);max-width:12.5em}
 .hero p.lead{font-size:clamp(18px,2vw,21px);color:var(--mut);max-width:40em;margin:18px 0 26px}
 .cta{display:flex;gap:12px;flex-wrap:wrap}.req{margin:16px 0 0;font-size:14px;color:var(--mut)}
-.shot{margin-top:34px;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
+.shot img{display:block;width:100%;height:auto}.shot{margin-top:34px;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
 .cap{font-size:14px;color:var(--mut);margin:12px 4px 0}.cap b{color:var(--ink)}
 .tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none}.tabs button{flex:none;font:600 14.5px ws,sans-serif;padding:9px 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--mut);cursor:pointer}.tabs button[aria-selected=true]{background:var(--btn);color:var(--btn-ink);border-color:transparent}
 section{padding:60px 0}
@@ -68,24 +68,25 @@ details{background:var(--card);border:1px solid var(--line);border-radius:14px;p
 @media(max-width:900px){.six,.guide{grid-template-columns:1fr 1fr}.show,.show.flip{grid-template-columns:1fr;gap:20px}.show.flip .txt{order:0}.watch{grid-template-columns:1fr 1fr}.dl{grid-template-columns:auto 1fr}.dl .btn{grid-column:1/-1;justify-content:center}.kv{grid-template-columns:repeat(2,auto)}}
 @media(max-width:560px){.six,.guide{grid-template-columns:1fr}.wrap{padding:0 16px}section{padding:44px 0}.btn{padding:12px 16px}.hero .cta .btn{flex:1 1 100%;justify-content:center}}
 </style>
-</head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-20P039G0LB"></script>
+<script src="/js/ga.js?v=g1"></script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="wsh"><div class="wsh-bar">
 <a class="wsh-brand" href="/"><img src="/logo-mark.png" width="46" height="46" alt="">Windosnap</a>
-<div class="wsh-nav" role="navigation" aria-label="Main"><a href="/">Home</a><a href="/features.html">Features</a><a href="/notch.html">Notch guide</a><a href="/#pricing">Pricing</a><a href="/about.html">About</a><a href="/#faq">FAQ</a><a href="/whats-new.html">Changelog</a></div>
-<span class="wsh-soc"><a class="wsh-ic wsh-yt" href="https://www.youtube.com/@windosnap" target="_blank" rel="noopener" aria-label="Windosnap on YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2C.5 9 .5 12 .5 12s0 3 .5 4.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.5-1.8.5-4.8.5-4.8s0-3-.5-4.8zM9.8 15.2V8.8l5.6 3.2z"/></svg></a>
+<div class="wsh-nav" role="navigation" aria-label="Main"><a href="/">Home</a><a href="/features.html">Features</a><a href="/notch.html">Notch guide</a><a href="/#pricing">Pricing</a><a href="/about.html">About</a><a href="/#faq">FAQ</a><a href="/whats-new.html">Changelog</a><a href="/contact.html">Contact</a></div>
+<span class="wsh-soc"><span class="wsh-fol"><a class="wsh-ic wsh-yt" href="https://www.youtube.com/@windosnap" target="_blank" rel="noopener" aria-label="Follow Windosnap on YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2C.5 9 .5 12 .5 12s0 3 .5 4.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.5-1.8.5-4.8.5-4.8s0-3-.5-4.8zM9.8 15.2V8.8l5.6 3.2z"/></svg></a><a class="wsh-ic wsh-ig" href="https://www.instagram.com/windosnap/" target="_blank" rel="noopener" aria-label="Follow Windosnap on Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.4" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="17.5" cy="6.5" r="1.35"/></svg></a><a class="wsh-ic wsh-x" href="https://x.com/windosnap" target="_blank" rel="noopener" aria-label="Follow Windosnap on X (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 1.2h3.7l-8 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.2h7.6l5.2 6.9zm-1.3 19.4h2L6.5 3.2H4.3z"/></svg></a><a class="wsh-ic wsh-tt" href="https://www.tiktok.com/@windosnap" target="_blank" rel="noopener" aria-label="Follow Windosnap on TikTok (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.5 0h3.9c.1 1.5.6 3.1 1.8 4.2 1.1 1.1 2.7 1.6 4.2 1.8v4c-1.4 0-2.9-.3-4.2-1-.6-.3-1.1-.6-1.6-.9v8.7c-.1 1.4-.5 2.8-1.4 3.9-1.3 1.9-3.6 3.2-5.9 3.2-1.4.1-2.9-.3-4.1-1-2-1.2-3.4-3.4-3.7-5.7v-1.5c.2-1.9 1.1-3.7 2.6-5 1.7-1.4 4-2.1 6.2-1.7v4.4c-1-.3-2.2-.2-3 .4-.6.4-1.1 1-1.4 1.7-.2.5-.1 1.1-.1 1.6.2 1.6 1.8 3 3.5 2.9 1.1 0 2.2-.7 2.8-1.6.2-.3.4-.7.4-1.1.1-1.8.1-3.6.1-5.4V0z"/></svg></a></span>
 <button type="button" class="wsh-ic" id="mode" aria-label="Switch light or dark"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.5 0-.9-.1-1.3A6 6 0 0 1 12 3z"/></svg></button></span>
 <a class="wsh-gs storebtn" href="/download.html">Get Started</a>
 </div></header>
 <main id="main"><div class="wrap">
-<div class="crumb"><span>Apps</span>›<span>Windows</span>›<b style="color:var(--ink)">Windosnap</b><a class="badge" href="/whats-new.html">New: dock, Launchpad and glass taskbar coming</a></div>
+<div class="crumb"><span>Apps</span>›<span>Windows</span>›<b style="color:var(--ink)">Windosnap</b><a class="badge" href="/whats-new.html"><!--REL:badge-->New in 1.2.2.0: 7 days free<!--/REL:badge--></a></div>
 <div class="hero">
-<div class="meta"><span>3 days free</span><span>Version 1.0.0.0</span><span>Windows 10 and 11</span></div>
+<div class="meta"><span>7 days free</span><span><!--REL:ver-->Version 1.2.2.0<!--/REL:ver--></span><span>Windows 10 and 11</span></div>
 <h1>Your windows, right where you left them.</h1>
 <p class="lead">Windosnap remembers where every app sits on every screen and puts it back. A small notch at the top of your screen holds the tools you reach for all day. No account, no tracking.</p>
 <div class="cta"><a class="btn yt" href="https://www.youtube.com/@windosnap"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z"/></svg>Watch on YouTube</a><a class="btn ghost" href="#features">What it does ↓</a><a class="btn" href="/download.html">Get Started</a></div>
-<p class="req">Runs on Windows 10 and 11. One PC per licence. $3.99 a year after 3 free days.</p>
+<p class="req">Runs on Windows 10 and 11. One PC per licence. $2.99 once, for life, after 7 free days.</p>
 <div class="lap"><div class="lap-lid"><i class="lap-cam"></i><div class="lap-screen" style="aspect-ratio:1100/670" data-w="1100" data-h="670"><iframe data-src="/demo-app.html" title="Windosnap app playing a live demo" loading="lazy" tabindex="0"></iframe></div></div><div class="lap-base"></div></div>
 <div class="phone"><video src="/video/m-notch-1.mp4" poster="/video/m-notch-1.webp" muted loop playsinline autoplay preload="metadata" aria-label="Windosnap app playing a live demo"></video></div>
 <p class="cap"><b>Everything in this laptop is playable.</b> Watch it run by itself, or click anywhere to take over.</p>
@@ -110,6 +111,7 @@ details{background:var(--card);border:1px solid var(--line);border-radius:14px;p
 <div style="margin-top:28px"><div class="lap"><div class="lap-lid"><i class="lap-cam"></i><div class="lap-screen" style="aspect-ratio:1100/744" data-w="1100" data-h="744"><iframe data-src="/demo-notch.html" title="Windosnap whole app demo" loading="lazy" tabindex="0"></iframe></div></div><div class="lap-base"></div></div>
 <div class="phone"><video src="/video/m-notch-2.mp4" poster="/video/m-notch-2.webp" muted loop playsinline autoplay preload="metadata" aria-label="Windosnap whole app demo"></video></div></div>
 </div></section>
+<!--REL:cards--><section id="glass"><div class="show"><div class="txt"><div class="eyebrow">New in 1.2.1.0</div><h2>Three looks, now with glass.</h2><p class="sub">Pick Classic, Frosted or Liquid Glass once, and the notch, the taskbar dock and the Windosnap window all change together.</p><ul><li>Classic: the solid look you know</li><li>Frosted: soft blurred glass</li><li>Liquid Glass: the new default for new installs</li></ul></div><div class="pic"><video src="/video/app-glass-looks.mp4" poster="/video/app-glass-looks-poster.webp" width="1280" height="720" style="display:block;width:100%;height:auto" autoplay muted loop playsinline preload="metadata" aria-label="The three looks in Windosnap 1.2.1.0: Classic, Frosted and Liquid Glass"></video></div></div></section><!--/REL:cards-->
 <section id="features"><div class="eyebrow">Features</div><h2>Six things Windosnap does.</h2>
 <div class="six">
 <div class="tile"><small>Memory</small><h3>Windows stay put</h3><p>Position, size and maximized state for every app, separately for each screen setup.</p></div>
@@ -137,28 +139,29 @@ details{background:var(--card);border:1px solid var(--line);border-radius:14px;p
 </div>
 <p style="margin-top:20px"><a class="btn yt" href="https://www.youtube.com/@windosnap"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z"/></svg>Open our YouTube channel</a></p></section>
 
-<section id="pricing"><div class="dl" id="download"><img src="/logo-mark.png" alt="Windosnap icon"><div><h2 style="font-size:30px">Free for 3 days.</h2><div class="kv" style="margin-top:12px"><div><small>Price</small><b>$3.99 a year</b></div><div><small>Version</small><b>1.0.0.0</b></div><div><small>Runs on</small><b>Windows 10, 11</b></div><div><small>Needs</small><b>No account</b></div></div></div><a class="btn" href="/download.html">Get Started</a></div>
+<section id="pricing"><div class="dl" id="download"><img src="/logo-mark.png" alt="Windosnap icon"><div><h2 style="font-size:30px">Free for 7 days.</h2><div class="kv" style="margin-top:12px"><div><small>Price</small><b>$2.99 once, for life</b></div><div><small>Version</small><b>1.2.2.0</b></div><div><small>Runs on</small><b>Windows 10, 11</b></div><div><small>Needs</small><b>No account</b></div></div></div><a class="btn" href="/download.html">Get Started</a></div>
 <p class="cap" style="margin-top:14px">One PC per licence. Refund within 24 hours of buying; after 24 hours, no refunds.</p>
 <div class="guide">
 <div class="tile"><span class="num">1</span><h3>Download</h3><p>Press Get Started and run the setup. It installs in seconds, with no questions.</p></div>
 <div class="tile"><span class="num">2</span><h3>Use it</h3><p>Open your apps as normal. Windosnap puts them where you left them.</p></div>
-<div class="tile"><span class="num">3</span><h3>Keep it</h3><p>After 3 free days, a licence is $3.99 a year, sent by email. It works offline.</p></div>
+<div class="tile"><span class="num">3</span><h3>Keep it</h3><p>After 7 free days, a lifetime activation code is $2.99 once, sent by email. It works offline.</p></div>
 </div>
 <div class="note"><b>Windows warns about a new app?</b> A brand-new app can show a "Windows protected your PC" screen. Choose <b>More info</b>, then <b>Run anyway</b>. Windosnap is made by Empire Hub Limited.</div></section>
 
 <section id="new"><div class="eyebrow">Changelog</div><h2>What's new.</h2>
-<div class="rel"><div class="v"><h3>Version 1.0.0.0</h3><span class="badge">Current</span><span style="color:var(--mut)">November 2026</span></div><ul><li>Window memory for each app and monitor setup, with scenes.</li><li>Gaming protection, the notch, message alerts, break reminders and Windos.</li><li>Edge light, themes, backups, hotkeys, file converter and PDF maker.</li><li>A Sound page and a play / pause button on the closed notch.</li><li>A faster speed test that picks the quickest server itself.</li></ul></div></section>
+<!--REL:home--><div class="rel"><div class="v"><h3>Version 1.2.2.0</h3><span class="badge">Current</span><span style="color:var(--mut)">December 2026</span></div><ul><li>The free trial is now 7 days for everyone.</li><li>Already had Windosnap before this update? You get 4 extra free days: 4 more on top of your 7, or 4 new days if your trial had already ended.</li><li>A notification tells you when the extra days are added. Update from the Windosnap icon by the clock: right-click it and choose &ldquo;Update ready: install now&rdquo;.</li></ul></div><div class="rel"><div class="v"><h3>Version 1.2.1.0</h3><span class="badge" style="background:transparent;border:1px solid currentColor;color:inherit;opacity:.7">Earlier</span><span style="color:var(--mut)">December 2026</span></div><ul><li>A new Look setting with three choices: Classic, Frosted and Liquid Glass. One choice changes the notch, the taskbar dock and the Windosnap window together.</li><li>Classic is the solid look you know, Frosted is soft blurred glass, and Liquid Glass is the new default.</li><li>Find it in Notch, then Notch look, then Look, or in the notch&rsquo;s own settings on the Theme tab.</li><li>Separate switches keep glass on the notch only, or on the taskbar dock only.</li><li>New installs start on the Glass theme with Liquid Glass and a slightly see-through notch. If you update, your current theme stays as it is.</li></ul></div><p style="margin-top:16px"><a class="btn ghost" href="/whats-new.html">All release notes</a></p><!--/REL:home--></section>
 
 <section id="faq"><div class="eyebrow">Questions</div><h2>Good to know.</h2>
-<details open><summary>Is there a free trial?</summary><p>Yes. 3 days free, then $3.99 a year for one PC. You get a licence key by email and activate it once. It then works offline.</p></details>
-<details><summary>Is it a subscription?</summary><p>Yes, a small one: $3.99 a year, renewing until you cancel on the seller's checkout page. You keep Windosnap until the year you paid for ends.</p></details>
+<details open><summary>Is there a free trial?</summary><p>Yes. 7 days free, then $2.99 once: a lifetime activation code for one PC. You get a licence key by email and activate it once. It then works offline.</p></details>
+<details><summary>Is it a subscription?</summary><p>No. $2.99 is paid once for a lifetime activation code for one PC. There is nothing to renew and no yearly fee.</p></details>
 <details><summary>Does it work with programs running as administrator?</summary><p>No. Windows stops normal apps from moving those windows, so Windosnap leaves them alone.</p></details>
 <details><summary>What does "one device" mean?</summary><p>Your licence covers one computer. To move it, press "Move to another PC" in Windosnap on the first one, then activate your key on the new PC.</p></details>
 <details><summary>Is Windosnap made by Microsoft?</summary><p>No. Windosnap is not affiliated with Microsoft or with any app whose logo it shows on your own PC.</p></details>
 </section>
 
-<section><div class="end"><h2>Your windows, right where you left them.</h2><p>3 days free. No account needed.</p><div class="cta"><a class="btn" href="/download.html">Get Started</a><a class="btn yt" href="https://www.youtube.com/@windosnap"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z"/></svg>Watch on YouTube</a></div></div></section>
+<section><div class="end"><h2>Your windows, right where you left them.</h2><p>7 days free. No account needed.</p><div class="cta"><a class="btn" href="/download.html">Get Started</a><a class="btn yt" href="https://www.youtube.com/@windosnap"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z"/></svg>Watch on YouTube</a></div></div></section>
 </div></main>
+<div class="wsfol" role="region" aria-label="Follow Windosnap"><div class="wsfol-in"><p class="wsfol-t">Follow Windosnap</p><div class="wsfol-row"><a class="wsfol-yt" href="https://www.youtube.com/@windosnap" target="_blank" rel="noopener" aria-label="Follow Windosnap on YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2C.5 9 .5 12 .5 12s0 3 .5 4.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.5-1.8.5-4.8.5-4.8s0-3-.5-4.8zM9.8 15.2V8.8l5.6 3.2z"/></svg><span>YouTube</span></a><a class="wsfol-ig" href="https://www.instagram.com/windosnap/" target="_blank" rel="noopener" aria-label="Follow Windosnap on Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.4" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="17.5" cy="6.5" r="1.35"/></svg><span>Instagram</span></a><a class="wsfol-x" href="https://x.com/windosnap" target="_blank" rel="noopener" aria-label="Follow Windosnap on X (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 1.2h3.7l-8 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.2h7.6l5.2 6.9zm-1.3 19.4h2L6.5 3.2H4.3z"/></svg><span>X</span></a><a class="wsfol-tt" href="https://www.tiktok.com/@windosnap" target="_blank" rel="noopener" aria-label="Follow Windosnap on TikTok (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.5 0h3.9c.1 1.5.6 3.1 1.8 4.2 1.1 1.1 2.7 1.6 4.2 1.8v4c-1.4 0-2.9-.3-4.2-1-.6-.3-1.1-.6-1.6-.9v8.7c-.1 1.4-.5 2.8-1.4 3.9-1.3 1.9-3.6 3.2-5.9 3.2-1.4.1-2.9-.3-4.1-1-2-1.2-3.4-3.4-3.7-5.7v-1.5c.2-1.9 1.1-3.7 2.6-5 1.7-1.4 4-2.1 6.2-1.7v4.4c-1-.3-2.2-.2-3 .4-.6.4-1.1 1-1.4 1.7-.2.5-.1 1.1-.1 1.6.2 1.6 1.8 3 3.5 2.9 1.1 0 2.2-.7 2.8-1.6.2-.3.4-.7.4-1.1.1-1.8.1-3.6.1-5.4V0z"/></svg><span>TikTok</span></a></div></div></div>
 <footer class="wsf"><div class="wsf-in"><div class="wsf-l"><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms &amp; Conditions</a><a href="/contact.html">Contact</a><a href="https://www.youtube.com/@windosnap" target="_blank" rel="noopener">YouTube</a></div><div>&copy; 2026 Empire Hub Limited. All rights reserved.</div><div class="wsf-fine">Windosnap is not affiliated with Microsoft or with any app whose logo it shows on your own PC.</div></div></footer>
 <script src="/js/site.js?v=n1"></script>
 <script src="/js/store.js?v=s1"></script>

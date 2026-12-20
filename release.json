@@ -1,0 +1,94 @@
+{
+  "app": "Windosnap",
+  "current": "1.2.2.0",
+  "releases": [
+    {
+      "version": "1.2.2.0",
+      "status": "live",
+      "date": "December 2026",
+      "headline": "7 days free",
+      "summary": "A longer free trial, and 4 extra free days for everyone who already has Windosnap.",
+      "cards": [],
+      "changes": [
+        "The free trial is now 7 days for everyone.",
+        "Already had Windosnap before this update? You get 4 extra free days: 4 more on top of your 7, or 4 new days if your trial had already ended.",
+        "A notification tells you when the extra days are added. Update from the Windosnap icon by the clock: right-click it and choose “Update ready: install now”."
+      ]
+    },
+    {
+      "version": "1.2.1.0",
+      "status": "earlier",
+      "date": "December 2026",
+      "headline": "Glass looks",
+      "summary": "New glass looks for the notch, the dock and the app.",
+      "cards": [],
+      "changes": [
+        "A new Look setting with three choices: Classic, Frosted and Liquid Glass. One choice changes the notch, the taskbar dock and the Windosnap window together.",
+        "Classic is the solid look you know, Frosted is soft blurred glass, and Liquid Glass is the new default.",
+        "Find it in Notch, then Notch look, then Look, or in the notch's own settings on the Theme tab.",
+        "Separate switches keep glass on the notch only, or on the taskbar dock only.",
+        "New installs start on the Glass theme with Liquid Glass and a slightly see-through notch. If you update, your current theme stays as it is."
+      ]
+    },
+    {
+      "version": "1.2.0.0",
+      "status": "earlier",
+      "date": "December 2026",
+      "headline": "The first big update",
+      "summary": "The first big update.",
+      "cards": [],
+      "changes": [
+        "The notch shows the Windos mascot, and Windos now asks what to call you the first time you start.",
+        "Weather, Stocks and Screen time are on by default; weather finds your place automatically and Stocks starts with Bitcoin, Ethereum, Bitcoin Cash, XRP, Apple, Microsoft and Tesla.",
+        "All the productivity apps in the notch are on by default.",
+        "The Orbit notch no longer clips its sides when opened, and the corner choices are now Orbit, Corner and Soft round.",
+        "The stock numbers no longer flicker, the main window remembers where you put it, and Restart rescue can be switched off for good.",
+        "A smarter assistant (follow-up questions, dates and fuller answers) and the Hey Windosnap microphone switches itself off when you are not using it.",
+        "The Windosnap theme, with 12 wallpapers that change every 5 minutes."
+      ]
+    },
+    {
+      "version": "1.0.2.0",
+      "status": "earlier",
+      "date": "December 2026",
+      "headline": "Clock zone fix",
+      "summary": "A fix for the notch clock Zone pickers.",
+      "cards": [],
+      "changes": [
+        "Fixed the Zone pickers for Clock 1 and Clock 2 on the notch: the mouse wheel now scrolls the list.",
+        "Cities are listed in alphabetical order by country, and pressing a letter jumps to the countries that start with it."
+      ]
+    },
+    {
+      "version": "1.0.1.0",
+      "status": "earlier",
+      "date": "December 2026",
+      "headline": "A price update",
+      "summary": "A price update.",
+      "cards": [],
+      "changes": [
+        "The price is $2.99 once: a lifetime activation code for one PC, with no yearly fee."
+      ]
+    },
+    {
+      "version": "1.0.0.0",
+      "status": "earlier",
+      "date": "November 2026",
+      "headline": "The first public release",
+      "summary": "The first public release.",
+      "cards": [],
+      "changes": [
+        "Window memory for each app and each monitor setup, with scenes and docking awareness.",
+        "Gaming protection that pauses Windosnap while your games run.",
+        "The notch, with clock, timers, music, weather, stocks, clipboard history, notes, system stats, speed test and translate.",
+        "Message alerts with app logos, break reminders and Windos, the mascot.",
+        "Edge light with several colours and motions.",
+        "Light, dark and follow-Windows themes.",
+        "Backups, window hotkeys and groups, a file converter (pictures, music, video, documents) and a PDF maker.",
+        "A Sound page beside Taskbar: sound visualizer looks, sensitivity, and a play / pause button right on the closed notch.",
+        "A much faster speed test that picks the quickest server by itself.",
+        "Private by design: no account and no tracking."
+      ]
+    }
+  ]
+}
